@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 5 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Default_suite" class="navigator-link">
+              <span class="suite-name border-failed">Default suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Default_suite" class="navigator-link ">
+                    <span>C:\Users\BODA\AppData\Local\Temp\testng-eclipse-1262058367\testng-customsuite.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Default_suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Default_suite" class="navigator-link ">
+                    <span>1 group</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Default_suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Default_suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Default_suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Default_suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">26 methods, 5 failed,   21 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Default_suite" class="hide-methods failed suite-Default_suite"> (hide)</a> <!-- hide-methods failed suite-Default_suite -->
+                      <a href="#" panel-name="suite-Default_suite" class="show-methods failed suite-Default_suite"> (show)</a> <!-- show-methods failed suite-Default_suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Default_suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC23 - Verify Address Details in Checkout Page&quot;, &quot;Checkout Automation&quot;)">runScenario("TC23 - Verify Address Details in Checkout Page", "Checkout Automation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC16 - Place Order Login before Checkout&quot;, &quot;Checkout Automation&quot;)">runScenario("TC16 - Place Order Login before Checkout", "Checkout Automation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC24 - Download Invoice after Purchase Order&quot;, &quot;Checkout Automation&quot;)">runScenario("TC24 - Download Invoice after Purchase Order", "Checkout Automation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC14 - Place Order Register while Checkout&quot;, &quot;Checkout Automation&quot;)">runScenario("TC14 - Place Order Register while Checkout", "Checkout Automation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC15 - Place Order Register before Checkout&quot;, &quot;Checkout Automation&quot;)">runScenario("TC15 - Place Order Register before Checkout", "Checkout Automation")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Default_suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Default_suite" class="hide-methods passed suite-Default_suite"> (hide)</a> <!-- hide-methods passed suite-Default_suite -->
+                      <a href="#" panel-name="suite-Default_suite" class="show-methods passed suite-Default_suite"> (show)</a> <!-- show-methods passed suite-Default_suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Default_suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC20 - Search products and verify cart after login&quot;, &quot;Shopping Cart&quot;)">runScenario("TC20 - Search products and verify cart after login", "Shopping Cart")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;View &amp; Cart Brand Products&quot;, &quot;Products Tests&quot;)">runScenario("View & Cart Brand Products", "Products Tests")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC05 - Register with an existing email&quot;, &quot;User Authentication&quot;)">runScenario("TC05 - Register with an existing email", "User Authentication")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC22 - Add to cart from recommended items&quot;, &quot;Shopping Cart&quot;)">runScenario("TC22 - Add to cart from recommended items", "Shopping Cart")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC07 - Verify Test Cases Page&quot;, &quot;Contact Us Form&quot;)">runScenario("TC07 - Verify Test Cases Page", "Contact Us Form")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Add review on product&quot;, &quot;Products Tests&quot;)">runScenario("Add review on product", "Products Tests")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC10 - Verify Subscription in home page&quot;, &quot;Contact Us Form&quot;)">runScenario("TC10 - Verify Subscription in home page", "Contact Us Form")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify All Products and product detail page&quot;, &quot;Products Tests&quot;)">runScenario("Verify All Products and product detail page", "Products Tests")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC02 - Login with correct email and password&quot;, &quot;User Authentication&quot;)">runScenario("TC02 - Login with correct email and password", "User Authentication")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC06 - Contact Us Form&quot;, &quot;Contact Us Form&quot;)">runScenario("TC06 - Contact Us Form", "Contact Us Form")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC03 - Login with incorrect email and password&quot;, &quot;User Authentication&quot;)">runScenario("TC03 - Login with incorrect email and password", "User Authentication")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC04 - Logout user&quot;, &quot;User Authentication&quot;)">runScenario("TC04 - Logout user", "User Authentication")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC11 - Verify subscription in cart page&quot;, &quot;Shopping Cart&quot;)">runScenario("TC11 - Verify subscription in cart page", "Shopping Cart")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;View Category Products&quot;, &quot;Products Tests&quot;)">runScenario("View Category Products", "Products Tests")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC13 - Verify product quantity in cart&quot;, &quot;Shopping Cart&quot;)">runScenario("TC13 - Verify product quantity in cart", "Shopping Cart")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC01 - Register a new user&quot;, &quot;User Authentication&quot;)">runScenario("TC01 - Register a new user", "User Authentication")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC17 - Remove products from cart&quot;, &quot;Shopping Cart&quot;)">runScenario("TC17 - Remove products from cart", "Shopping Cart")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC12 - Add products in cart&quot;, &quot;Shopping Cart&quot;)">runScenario("TC12 - Add products in cart", "Shopping Cart")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC25 - Verify Scroll Up using Arrow button and Scroll Down functionality&quot;, &quot;Contact Us Form&quot;)">runScenario("TC25 - Verify Scroll Up using Arrow button and Scroll Down functionality", "Contact Us Form")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Search Product&quot;, &quot;Products Tests&quot;)">runScenario("Search Product", "Products Tests")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC26 - Verify Scroll Up without Arrow button and Scroll Down functionality&quot;, &quot;Contact Us Form&quot;)">runScenario("TC26 - Verify Scroll Up without Arrow button and Scroll Down functionality", "Contact Us Form")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Default_suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Default_suite" class="panel Default_suite">
+          <div class="suite-Default_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">runners.TestRunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC23 - Verify Address Details in Checkout Page&quot;, &quot;Checkout Automation&quot;)">
+                  </a> <!-- runScenario("TC23 - Verify Address Details in Checkout Page", "Checkout Automation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC23 - Verify Address Details in Checkout Page","Checkout Automation")</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: .features_items
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.50.0&apos;, revision: &apos;be845fb be845fb44341cd7a6e7b27ba02dc1bdcf69dc51c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;26.0.2&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 27720, ms:edgeOptions: {debuggerAddress: localhost:49834}, msedge: {msedgedriverVersion: 158.0.4370.61 (933a6f1fcbad..., userDataDir: C:\Users\BODA\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49834/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b998fb8826d28fa6c221193e53f86b9e
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at pages.CheckoutPage.waitForHomePage(CheckoutPage.java:30)
+	at pages.CheckoutPage.addFirstProductToCart(CheckoutPage.java:48)
+	at stepdefinitions.CheckoutSteps.the_checkout_user_adds_the_first_product_to_the_cart(CheckoutSteps.java:107)
+	at ✽.the checkout user adds the first product to the cart(file:///E:/DEPI/AutomationExercise/src/test/resources/features/Checkout.feature:49)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC16 - Place Order Login before Checkout&quot;, &quot;Checkout Automation&quot;)">
+                  </a> <!-- runScenario("TC16 - Place Order Login before Checkout", "Checkout Automation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC16 - Place Order Login before Checkout","Checkout Automation")</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //a[contains(text(),&apos;Logged in as&apos;)], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//a[contains(text(),&apos;Logged in as&apos;)]&quot;}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.50.0&apos;, revision: &apos;be845fb be845fb44341cd7a6e7b27ba02dc1bdcf69dc51c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;26.0.2&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 39236, ms:edgeOptions: {debuggerAddress: localhost:51232}, msedge: {msedgedriverVersion: 158.0.4370.61 (933a6f1fcbad..., userDataDir: C:\Users\BODA\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51232/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 493fa3fe51fa11acfabb72d19307bc37
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at pages.CheckoutPage.isLoggedInVisible(CheckoutPage.java:87)
+	at stepdefinitions.CheckoutSteps.the_checkout_user_logs_in_with_the_shared_test_account(CheckoutSteps.java:101)
+	at ✽.the checkout user logs in with the shared test account(file:///E:/DEPI/AutomationExercise/src/test/resources/features/Checkout.feature:36)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC24 - Download Invoice after Purchase Order&quot;, &quot;Checkout Automation&quot;)">
+                  </a> <!-- runScenario("TC24 - Download Invoice after Purchase Order", "Checkout Automation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC24 - Download Invoice after Purchase Order","Checkout Automation")</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: .features_items
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.50.0&apos;, revision: &apos;be845fb be845fb44341cd7a6e7b27ba02dc1bdcf69dc51c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;26.0.2&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 44360, ms:edgeOptions: {debuggerAddress: localhost:58769}, msedge: {msedgedriverVersion: 158.0.4370.61 (933a6f1fcbad..., userDataDir: C:\Users\BODA\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58769/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b355a2b09acc9f42d9f3e06fb06ccb56
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at pages.CheckoutPage.waitForHomePage(CheckoutPage.java:30)
+	at pages.CheckoutPage.addFirstProductToCart(CheckoutPage.java:48)
+	at stepdefinitions.CheckoutSteps.the_checkout_user_adds_the_first_product_to_the_cart(CheckoutSteps.java:107)
+	at ✽.the checkout user adds the first product to the cart(file:///E:/DEPI/AutomationExercise/src/test/resources/features/Checkout.feature:61)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC14 - Place Order Register while Checkout&quot;, &quot;Checkout Automation&quot;)">
+                  </a> <!-- runScenario("TC14 - Place Order Register while Checkout", "Checkout Automation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC14 - Place Order Register while Checkout","Checkout Automation")</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by By.cssSelector: a.check_out to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;a.check_out&quot;}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.50.0&apos;, revision: &apos;be845fb be845fb44341cd7a6e7b27ba02dc1bdcf69dc51c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;26.0.2&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 25764, ms:edgeOptions: {debuggerAddress: localhost:65082}, msedge: {msedgedriverVersion: 158.0.4370.61 (933a6f1fcbad..., userDataDir: C:\Users\BODA\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65082/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e4c0642fd6efe42e015bd672ee30fa55
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at pages.CheckoutPage.clickProceedToCheckout(CheckoutPage.java:62)
+	at stepdefinitions.CheckoutSteps.the_checkout_user_opens_the_cart_and_proceeds_to_checkout(CheckoutSteps.java:113)
+	at ✽.the checkout user opens the cart and proceeds to checkout(file:///E:/DEPI/AutomationExercise/src/test/resources/features/Checkout.feature:7)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC15 - Place Order Register before Checkout&quot;, &quot;Checkout Automation&quot;)">
+                  </a> <!-- runScenario("TC15 - Place Order Register before Checkout", "Checkout Automation") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC15 - Place Order Register before Checkout","Checkout Automation")</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: .features_items
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.50.0&apos;, revision: &apos;be845fb be845fb44341cd7a6e7b27ba02dc1bdcf69dc51c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;26.0.2&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 50284, ms:edgeOptions: {debuggerAddress: localhost:49689}, msedge: {msedgedriverVersion: 158.0.4370.61 (933a6f1fcbad..., userDataDir: C:\Users\BODA\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49689/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 160cf9dfe2be80ef984186fceee8853f
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at pages.CheckoutPage.waitForHomePage(CheckoutPage.java:30)
+	at pages.CheckoutPage.addFirstProductToCart(CheckoutPage.java:48)
+	at stepdefinitions.CheckoutSteps.the_checkout_user_adds_the_first_product_to_the_cart(CheckoutSteps.java:107)
+	at ✽.the checkout user adds the first product to the cart(file:///E:/DEPI/AutomationExercise/src/test/resources/features/Checkout.feature:24)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-failed -->
+          <div class="suite-Default_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">runners.TestRunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC20 - Search products and verify cart after login&quot;, &quot;Shopping Cart&quot;)">
+                  </a> <!-- runScenario("TC20 - Search products and verify cart after login", "Shopping Cart") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC20 - Search products and verify cart after login","Shopping Cart")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;View &amp; Cart Brand Products&quot;, &quot;Products Tests&quot;)">
+                  </a> <!-- runScenario("View & Cart Brand Products", "Products Tests") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("View & Cart Brand Products","Products Tests")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC05 - Register with an existing email&quot;, &quot;User Authentication&quot;)">
+                  </a> <!-- runScenario("TC05 - Register with an existing email", "User Authentication") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC05 - Register with an existing email","User Authentication")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC22 - Add to cart from recommended items&quot;, &quot;Shopping Cart&quot;)">
+                  </a> <!-- runScenario("TC22 - Add to cart from recommended items", "Shopping Cart") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC22 - Add to cart from recommended items","Shopping Cart")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC07 - Verify Test Cases Page&quot;, &quot;Contact Us Form&quot;)">
+                  </a> <!-- runScenario("TC07 - Verify Test Cases Page", "Contact Us Form") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC07 - Verify Test Cases Page","Contact Us Form")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Add review on product&quot;, &quot;Products Tests&quot;)">
+                  </a> <!-- runScenario("Add review on product", "Products Tests") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Add review on product","Products Tests")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC10 - Verify Subscription in home page&quot;, &quot;Contact Us Form&quot;)">
+                  </a> <!-- runScenario("TC10 - Verify Subscription in home page", "Contact Us Form") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC10 - Verify Subscription in home page","Contact Us Form")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify All Products and product detail page&quot;, &quot;Products Tests&quot;)">
+                  </a> <!-- runScenario("Verify All Products and product detail page", "Products Tests") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify All Products and product detail page","Products Tests")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC02 - Login with correct email and password&quot;, &quot;User Authentication&quot;)">
+                  </a> <!-- runScenario("TC02 - Login with correct email and password", "User Authentication") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC02 - Login with correct email and password","User Authentication")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC06 - Contact Us Form&quot;, &quot;Contact Us Form&quot;)">
+                  </a> <!-- runScenario("TC06 - Contact Us Form", "Contact Us Form") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC06 - Contact Us Form","Contact Us Form")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC03 - Login with incorrect email and password&quot;, &quot;User Authentication&quot;)">
+                  </a> <!-- runScenario("TC03 - Login with incorrect email and password", "User Authentication") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC03 - Login with incorrect email and password","User Authentication")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC04 - Logout user&quot;, &quot;User Authentication&quot;)">
+                  </a> <!-- runScenario("TC04 - Logout user", "User Authentication") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC04 - Logout user","User Authentication")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC11 - Verify subscription in cart page&quot;, &quot;Shopping Cart&quot;)">
+                  </a> <!-- runScenario("TC11 - Verify subscription in cart page", "Shopping Cart") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC11 - Verify subscription in cart page","Shopping Cart")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;View Category Products&quot;, &quot;Products Tests&quot;)">
+                  </a> <!-- runScenario("View Category Products", "Products Tests") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("View Category Products","Products Tests")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC13 - Verify product quantity in cart&quot;, &quot;Shopping Cart&quot;)">
+                  </a> <!-- runScenario("TC13 - Verify product quantity in cart", "Shopping Cart") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC13 - Verify product quantity in cart","Shopping Cart")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC01 - Register a new user&quot;, &quot;User Authentication&quot;)">
+                  </a> <!-- runScenario("TC01 - Register a new user", "User Authentication") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC01 - Register a new user","User Authentication")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC17 - Remove products from cart&quot;, &quot;Shopping Cart&quot;)">
+                  </a> <!-- runScenario("TC17 - Remove products from cart", "Shopping Cart") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC17 - Remove products from cart","Shopping Cart")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC12 - Add products in cart&quot;, &quot;Shopping Cart&quot;)">
+                  </a> <!-- runScenario("TC12 - Add products in cart", "Shopping Cart") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC12 - Add products in cart","Shopping Cart")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC25 - Verify Scroll Up using Arrow button and Scroll Down functionality&quot;, &quot;Contact Us Form&quot;)">
+                  </a> <!-- runScenario("TC25 - Verify Scroll Up using Arrow button and Scroll Down functionality", "Contact Us Form") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC25 - Verify Scroll Up using Arrow button and Scroll Down functionality","Contact Us Form")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Search Product&quot;, &quot;Products Tests&quot;)">
+                  </a> <!-- runScenario("Search Product", "Products Tests") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Search Product","Products Tests")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC26 - Verify Scroll Up without Arrow button and Scroll Down functionality&quot;, &quot;Contact Us Form&quot;)">
+                  </a> <!-- runScenario("TC26 - Verify Scroll Up without Arrow button and Scroll Down functionality", "Contact Us Form") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC26 - Verify Scroll Up without Arrow button and Scroll Down functionality","Contact Us Form")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-passed -->
+        </div> <!-- panel Default_suite -->
+        <div panel-name="test-xml-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\BODA\AppData\Local\Temp\testng-eclipse-1262058367\testng-customsuite.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Default suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Default test&quot; verbose=&quot;2&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;runners.TestRunner&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Default test --&gt;
+&lt;/suite&gt; &lt;!-- Default suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Default test (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">cucumber</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">runScenario</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Default_suite');
+function tableData_Default_suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(26);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'runScenario')
+data.setCell(0, 2, 'runners.TestRunner')
+data.setCell(0, 3, 70126);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'runScenario')
+data.setCell(1, 2, 'runners.TestRunner')
+data.setCell(1, 3, 69141);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'runScenario')
+data.setCell(2, 2, 'runners.TestRunner')
+data.setCell(2, 3, 68896);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'runScenario')
+data.setCell(3, 2, 'runners.TestRunner')
+data.setCell(3, 3, 68371);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'runScenario')
+data.setCell(4, 2, 'runners.TestRunner')
+data.setCell(4, 3, 67324);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'runScenario')
+data.setCell(5, 2, 'runners.TestRunner')
+data.setCell(5, 3, 55910);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'runScenario')
+data.setCell(6, 2, 'runners.TestRunner')
+data.setCell(6, 3, 48786);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'runScenario')
+data.setCell(7, 2, 'runners.TestRunner')
+data.setCell(7, 3, 42027);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'runScenario')
+data.setCell(8, 2, 'runners.TestRunner')
+data.setCell(8, 3, 37236);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'runScenario')
+data.setCell(9, 2, 'runners.TestRunner')
+data.setCell(9, 3, 36941);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'runScenario')
+data.setCell(10, 2, 'runners.TestRunner')
+data.setCell(10, 3, 35637);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'runScenario')
+data.setCell(11, 2, 'runners.TestRunner')
+data.setCell(11, 3, 34449);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'runScenario')
+data.setCell(12, 2, 'runners.TestRunner')
+data.setCell(12, 3, 34019);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'runScenario')
+data.setCell(13, 2, 'runners.TestRunner')
+data.setCell(13, 3, 28663);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'runScenario')
+data.setCell(14, 2, 'runners.TestRunner')
+data.setCell(14, 3, 27020);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'runScenario')
+data.setCell(15, 2, 'runners.TestRunner')
+data.setCell(15, 3, 24519);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'runScenario')
+data.setCell(16, 2, 'runners.TestRunner')
+data.setCell(16, 3, 23582);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'runScenario')
+data.setCell(17, 2, 'runners.TestRunner')
+data.setCell(17, 3, 20143);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'runScenario')
+data.setCell(18, 2, 'runners.TestRunner')
+data.setCell(18, 3, 19837);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'runScenario')
+data.setCell(19, 2, 'runners.TestRunner')
+data.setCell(19, 3, 19545);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'runScenario')
+data.setCell(20, 2, 'runners.TestRunner')
+data.setCell(20, 3, 18572);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'runScenario')
+data.setCell(21, 2, 'runners.TestRunner')
+data.setCell(21, 3, 17715);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'runScenario')
+data.setCell(22, 2, 'runners.TestRunner')
+data.setCell(22, 3, 17237);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'runScenario')
+data.setCell(23, 2, 'runners.TestRunner')
+data.setCell(23, 3, 16410);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'runScenario')
+data.setCell(24, 2, 'runners.TestRunner')
+data.setCell(24, 3, 13525);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'runScenario')
+data.setCell(25, 2, 'runners.TestRunner')
+data.setCell(25, 3, 12891);
+window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 15 minutes</span>
+              <div id="times-div-Default_suite">
+              </div> <!-- times-div-Default_suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">runners.TestRunner</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpClass(org.testng.TestRunner@68e62b3b)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC01 - Register a new user", "User Authentication")</span>
+                <span class="method-start">883 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC02 - Login with correct email and password", "User Authentication")</span>
+                <span class="method-start">38129 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC03 - Login with incorrect email and password", "User Authentication")</span>
+                <span class="method-start">94042 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC04 - Logout user", "User Authentication")</span>
+                <span class="method-start">128494 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC05 - Register with an existing email", "User Authentication")</span>
+                <span class="method-start">157163 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC12 - Add products in cart", "Shopping Cart")</span>
+                <span class="method-start">181683 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC13 - Verify product quantity in cart", "Shopping Cart")</span>
+                <span class="method-start">198095 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC17 - Remove products from cart", "Shopping Cart")</span>
+                <span class="method-start">217642 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC11 - Verify subscription in cart page", "Shopping Cart")</span>
+                <span class="method-start">251663 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC22 - Add to cart from recommended items", "Shopping Cart")</span>
+                <span class="method-start">271807 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC20 - Search products and verify cart after login", "Shopping Cart")</span>
+                <span class="method-start">289045 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC14 - Place Order Register while Checkout", "Checkout Automation")</span>
+                <span class="method-start">359175 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC15 - Place Order Register before Checkout", "Checkout Automation")</span>
+                <span class="method-start">396122 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC16 - Place Order Login before Checkout", "Checkout Automation")</span>
+                <span class="method-start">465022 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC23 - Verify Address Details in Checkout Page", "Checkout Automation")</span>
+                <span class="method-start">533394 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC24 - Download Invoice after Purchase Order", "Checkout Automation")</span>
+                <span class="method-start">602538 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC06 - Contact Us Form", "Contact Us Form")</span>
+                <span class="method-start">669865 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC07 - Verify Test Cases Page", "Contact Us Form")</span>
+                <span class="method-start">711896 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC10 - Verify Subscription in home page", "Contact Us Form")</span>
+                <span class="method-start">729613 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC25 - Verify Scroll Up using Arrow button and Scroll Down functionality", "Contact Us Form")</span>
+                <span class="method-start">748188 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC26 - Verify Scroll Up without Arrow button and Scroll Down functionality", "Contact Us Form")</span>
+                <span class="method-start">761080 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify All Products and product detail page", "Products Tests")</span>
+                <span class="method-start">774606 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Search Product", "Products Tests")</span>
+                <span class="method-start">798188 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("View Category Products", "Products Tests")</span>
+                <span class="method-start">825211 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("View & Cart Brand Products", "Products Tests")</span>
+                <span class="method-start">845051 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Add review on product", "Products Tests")</span>
+                <span class="method-start">893839 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">929485 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

@@ -1,0 +1,350 @@
+<html>
+<head>
+<title>TestNG:  Default test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Default test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>21/5/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Dec 07 00:10:24 EET 2026</td>
+</tr>
+<tr><td>Total time:</td><td>929 seconds (929542 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC23 - Verify Address Details in Checkout Page", "Checkout Automation"</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: .features_items
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.50.0&apos;, revision: &apos;be845fb be845fb44341cd7a6e7b27ba02dc1bdcf69dc51c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;26.0.2&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 27720, ms:edgeOptions: {debuggerAddress: localhost:49834}, msedge: {msedgedriverVersion: 158.0.4370.61 (933a6f1fcbad..., userDataDir: C:\Users\BODA\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49834/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b998fb8826d28fa6c221193e53f86b9e
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at pages.CheckoutPage.waitForHomePage(CheckoutPage.java:30)
+	at pages.CheckoutPage.addFirstProductToCart(CheckoutPage.java:48)
+	at stepdefinitions.CheckoutSteps.the_checkout_user_adds_the_first_product_to_the_cart(CheckoutSteps.java:107)
+	at ✽.the checkout user adds the first product to the cart(file:///E:/DEPI/AutomationExercise/src/test/resources/features/Checkout.feature:49)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1743583213", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1743583213'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: .features_items
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.50.0&apos;, revision: &apos;be845fb be845fb44341cd7a6e7b27ba02dc1bdcf69dc51c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;26.0.2&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 27720, ms:edgeOptions: {debuggerAddress: localhost:49834}, msedge: {msedgedriverVersion: 158.0.4370.61 (933a6f1fcbad..., userDataDir: C:\Users\BODA\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49834/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b998fb8826d28fa6c221193e53f86b9e
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at pages.CheckoutPage.waitForHomePage(CheckoutPage.java:30)
+	at pages.CheckoutPage.addFirstProductToCart(CheckoutPage.java:48)
+	at stepdefinitions.CheckoutSteps.the_checkout_user_adds_the_first_product_to_the_cart(CheckoutSteps.java:107)
+	at ✽.the checkout user adds the first product to the cart(file:///E:/DEPI/AutomationExercise/src/test/resources/features/Checkout.feature:49)
+</pre></div></td>
+<td>69</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC16 - Place Order Login before Checkout", "Checkout Automation"</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //a[contains(text(),&apos;Logged in as&apos;)], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//a[contains(text(),&apos;Logged in as&apos;)]&quot;}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.50.0&apos;, revision: &apos;be845fb be845fb44341cd7a6e7b27ba02dc1bdcf69dc51c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;26.0.2&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 39236, ms:edgeOptions: {debuggerAddress: localhost:51232}, msedge: {msedgedriverVersion: 158.0.4370.61 (933a6f1fcbad..., userDataDir: C:\Users\BODA\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51232/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 493fa3fe51fa11acfabb72d19307bc37
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at pages.CheckoutPage.isLoggedInVisible(CheckoutPage.java:87)
+	at stepdefinitions.CheckoutSteps.the_checkout_user_logs_in_with_the_shared_test_account(CheckoutSteps.java:101)
+	at ✽.the checkout user logs in with the shared test account(file:///E:/DEPI/AutomationExercise/src/test/resources/features/Checkout.feature:36)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1276365319", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1276365319'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //a[contains(text(),&apos;Logged in as&apos;)], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//a[contains(text(),&apos;Logged in as&apos;)]&quot;}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.50.0&apos;, revision: &apos;be845fb be845fb44341cd7a6e7b27ba02dc1bdcf69dc51c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;26.0.2&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 39236, ms:edgeOptions: {debuggerAddress: localhost:51232}, msedge: {msedgedriverVersion: 158.0.4370.61 (933a6f1fcbad..., userDataDir: C:\Users\BODA\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51232/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 493fa3fe51fa11acfabb72d19307bc37
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at pages.CheckoutPage.isLoggedInVisible(CheckoutPage.java:87)
+	at stepdefinitions.CheckoutSteps.the_checkout_user_logs_in_with_the_shared_test_account(CheckoutSteps.java:101)
+	at ✽.the checkout user logs in with the shared test account(file:///E:/DEPI/AutomationExercise/src/test/resources/features/Checkout.feature:36)
+</pre></div></td>
+<td>68</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC24 - Download Invoice after Purchase Order", "Checkout Automation"</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: .features_items
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.50.0&apos;, revision: &apos;be845fb be845fb44341cd7a6e7b27ba02dc1bdcf69dc51c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;26.0.2&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 44360, ms:edgeOptions: {debuggerAddress: localhost:58769}, msedge: {msedgedriverVersion: 158.0.4370.61 (933a6f1fcbad..., userDataDir: C:\Users\BODA\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58769/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b355a2b09acc9f42d9f3e06fb06ccb56
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at pages.CheckoutPage.waitForHomePage(CheckoutPage.java:30)
+	at pages.CheckoutPage.addFirstProductToCart(CheckoutPage.java:48)
+	at stepdefinitions.CheckoutSteps.the_checkout_user_adds_the_first_product_to_the_cart(CheckoutSteps.java:107)
+	at ✽.the checkout user adds the first product to the cart(file:///E:/DEPI/AutomationExercise/src/test/resources/features/Checkout.feature:61)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1503914743", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1503914743'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: .features_items
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.50.0&apos;, revision: &apos;be845fb be845fb44341cd7a6e7b27ba02dc1bdcf69dc51c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;26.0.2&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 44360, ms:edgeOptions: {debuggerAddress: localhost:58769}, msedge: {msedgedriverVersion: 158.0.4370.61 (933a6f1fcbad..., userDataDir: C:\Users\BODA\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58769/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b355a2b09acc9f42d9f3e06fb06ccb56
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at pages.CheckoutPage.waitForHomePage(CheckoutPage.java:30)
+	at pages.CheckoutPage.addFirstProductToCart(CheckoutPage.java:48)
+	at stepdefinitions.CheckoutSteps.the_checkout_user_adds_the_first_product_to_the_cart(CheckoutSteps.java:107)
+	at ✽.the checkout user adds the first product to the cart(file:///E:/DEPI/AutomationExercise/src/test/resources/features/Checkout.feature:61)
+</pre></div></td>
+<td>67</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC14 - Place Order Register while Checkout", "Checkout Automation"</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by By.cssSelector: a.check_out to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;a.check_out&quot;}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.50.0&apos;, revision: &apos;be845fb be845fb44341cd7a6e7b27ba02dc1bdcf69dc51c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;26.0.2&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 25764, ms:edgeOptions: {debuggerAddress: localhost:65082}, msedge: {msedgedriverVersion: 158.0.4370.61 (933a6f1fcbad..., userDataDir: C:\Users\BODA\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65082/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e4c0642fd6efe42e015bd672ee30fa55
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at pages.CheckoutPage.clickProceedToCheckout(CheckoutPage.java:62)
+	at stepdefinitions.CheckoutSteps.the_checkout_user_opens_the_cart_and_proceeds_to_checkout(CheckoutSteps.java:113)
+	at ✽.the checkout user opens the cart and proceeds to checkout(file:///E:/DEPI/AutomationExercise/src/test/resources/features/Checkout.feature:7)
+</pre></div><a href='#' onClick='toggleBox("stack-trace676153477", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace676153477'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by By.cssSelector: a.check_out to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;a.check_out&quot;}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.50.0&apos;, revision: &apos;be845fb be845fb44341cd7a6e7b27ba02dc1bdcf69dc51c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;26.0.2&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 25764, ms:edgeOptions: {debuggerAddress: localhost:65082}, msedge: {msedgedriverVersion: 158.0.4370.61 (933a6f1fcbad..., userDataDir: C:\Users\BODA\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65082/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e4c0642fd6efe42e015bd672ee30fa55
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at pages.CheckoutPage.clickProceedToCheckout(CheckoutPage.java:62)
+	at stepdefinitions.CheckoutSteps.the_checkout_user_opens_the_cart_and_proceeds_to_checkout(CheckoutSteps.java:113)
+	at ✽.the checkout user opens the cart and proceeds to checkout(file:///E:/DEPI/AutomationExercise/src/test/resources/features/Checkout.feature:7)
+</pre></div></td>
+<td>36</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC15 - Place Order Register before Checkout", "Checkout Automation"</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: .features_items
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.50.0&apos;, revision: &apos;be845fb be845fb44341cd7a6e7b27ba02dc1bdcf69dc51c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;26.0.2&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 50284, ms:edgeOptions: {debuggerAddress: localhost:49689}, msedge: {msedgedriverVersion: 158.0.4370.61 (933a6f1fcbad..., userDataDir: C:\Users\BODA\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49689/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 160cf9dfe2be80ef984186fceee8853f
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at pages.CheckoutPage.waitForHomePage(CheckoutPage.java:30)
+	at pages.CheckoutPage.addFirstProductToCart(CheckoutPage.java:48)
+	at stepdefinitions.CheckoutSteps.the_checkout_user_adds_the_first_product_to_the_cart(CheckoutSteps.java:107)
+	at ✽.the checkout user adds the first product to the cart(file:///E:/DEPI/AutomationExercise/src/test/resources/features/Checkout.feature:24)
+</pre></div><a href='#' onClick='toggleBox("stack-trace583178920", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace583178920'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: .features_items
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.50.0&apos;, revision: &apos;be845fb be845fb44341cd7a6e7b27ba02dc1bdcf69dc51c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;26.0.2&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 50284, ms:edgeOptions: {debuggerAddress: localhost:49689}, msedge: {msedgedriverVersion: 158.0.4370.61 (933a6f1fcbad..., userDataDir: C:\Users\BODA\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49689/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 160cf9dfe2be80ef984186fceee8853f
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at pages.CheckoutPage.waitForHomePage(CheckoutPage.java:30)
+	at pages.CheckoutPage.addFirstProductToCart(CheckoutPage.java:48)
+	at stepdefinitions.CheckoutSteps.the_checkout_user_adds_the_first_product_to_the_cart(CheckoutSteps.java:107)
+	at ✽.the checkout user adds the first product to the cart(file:///E:/DEPI/AutomationExercise/src/test/resources/features/Checkout.feature:24)
+</pre></div></td>
+<td>68</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC20 - Search products and verify cart after login", "Shopping Cart"</td>
+<td></td>
+<td>70</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "View & Cart Brand Products", "Products Tests"</td>
+<td></td>
+<td>48</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC05 - Register with an existing email", "User Authentication"</td>
+<td></td>
+<td>24</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC22 - Add to cart from recommended items", "Shopping Cart"</td>
+<td></td>
+<td>17</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC07 - Verify Test Cases Page", "Contact Us Form"</td>
+<td></td>
+<td>17</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Add review on product", "Products Tests"</td>
+<td></td>
+<td>35</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC10 - Verify Subscription in home page", "Contact Us Form"</td>
+<td></td>
+<td>18</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify All Products and product detail page", "Products Tests"</td>
+<td></td>
+<td>23</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC02 - Login with correct email and password", "User Authentication"</td>
+<td></td>
+<td>55</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC06 - Contact Us Form", "Contact Us Form"</td>
+<td></td>
+<td>42</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC03 - Login with incorrect email and password", "User Authentication"</td>
+<td></td>
+<td>34</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC04 - Logout user", "User Authentication"</td>
+<td></td>
+<td>28</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC11 - Verify subscription in cart page", "Shopping Cart"</td>
+<td></td>
+<td>20</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "View Category Products", "Products Tests"</td>
+<td></td>
+<td>19</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC13 - Verify product quantity in cart", "Shopping Cart"</td>
+<td></td>
+<td>19</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC01 - Register a new user", "User Authentication"</td>
+<td></td>
+<td>37</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC17 - Remove products from cart", "Shopping Cart"</td>
+<td></td>
+<td>34</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC12 - Add products in cart", "Shopping Cart"</td>
+<td></td>
+<td>16</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC25 - Verify Scroll Up using Arrow button and Scroll Down functionality", "Contact Us Form"</td>
+<td></td>
+<td>12</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Search Product", "Products Tests"</td>
+<td></td>
+<td>27</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "TC26 - Verify Scroll Up without Arrow button and Scroll Down functionality", "Contact Us Form"</td>
+<td></td>
+<td>13</td>
+<td>runners.TestRunner@79e2c065</td></tr>
+</table><p>
+</body>
+</html>
